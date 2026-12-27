@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أحمد عمران | صانع محتوى</title>
+<meta name="description" content="أحمد عمران، صانع محتوى في تطوير الذات والتنمية البشرية وقراءة الكتب، وطالب هندسة كمبيوتر في جامعة مايو.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+body{margin:0}
+/* layout: sticky nav, split hero, course band, video grid, article list, footer */
+:root{--bg:#f6f9f8;--surface:#fff;--fg:#10262a;--muted:#54696d;--accent:#0c6b6f;--on-accent:#fff;--mark:#ffd84d;--line:#d7e3e1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1b1d;--surface:#152629;--fg:#e8f1f0;--muted:#9db3b5;--accent:#5cc7c4;--on-accent:#08191a;--mark:#8a6d00;--line:#27403f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1b1d;--surface:#152629;--fg:#e8f1f0;--muted:#9db3b5;--accent:#5cc7c4;--on-accent:#08191a;--mark:#8a6d00;--line:#27403f;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:16px/1.8 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.45;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6vw,3.3rem);font-weight:800}
+h2{font-size:1.5rem;margin-bottom:20px}
+h3{font-size:1.05rem}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;padding-block:12px}
+nav div{display:flex;flex-wrap:wrap;gap:18px}
+nav a{text-decoration:none;color:var(--fg)}
+.brand{font-family:Alexandria,Tahoma,sans-serif;font-weight:800}
+section{padding-block:48px;scroll-margin-top:60px}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:32px;align-items:center}
+.hero>*{min-width:0}
+.hl{background:linear-gradient(transparent 58%,var(--mark) 58% 90%,transparent 90%)}
+.photo{aspect-ratio:1;max-width:100%;border-radius:50%;background:var(--surface);border:3px dashed var(--accent);display:grid;place-items:center;overflow:hidden;color:var(--muted);width:280px;justify-self:center}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:10px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+.course{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.video{text-decoration:none;color:var(--fg)}
+.thumb{aspect-ratio:16/9;border-radius:12px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-size:2rem}
+.post{padding-block:18px;border-bottom:1px solid var(--line)}
+.post p{margin:4px 0;color:var(--muted);max-width:65ch}
+footer{border-top:1px solid var(--line);padding-block:32px;color:var(--muted)}
+footer div{display:flex;flex-wrap:wrap;gap:18px}
+@media (max-width:700px){.hero{grid-template-columns:1fr}.photo{width:200px;order:-1}}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.photo{font-size:2.5rem}
+</style>
+</head>
+<body>
+<div dir="rtl" lang="ar">
+<header><nav class="wrap"><span class="brand">أحمد عمران</span><div><a href="#home">الرئيسية</a><a href="#about">عني</a><a href="#topics">المحتوى</a><a href="#contact">تواصل معايا</a></div></nav></header>
+<main class="wrap">
+<section id="home" class="hero">
+  <div><p>أهلًا، أنا</p><h1><span class="hl">أحمد عمران</span></h1>
+  <p>صانع محتوى في تطوير الذات والتنمية البشرية وقراءة الكتب، وطالب في سنة أولى هندسة كمبيوتر بجامعة مايو.</p>
+  <a class="btn" href="#contact">تواصل معايا للشغل</a></div>
+  <!-- لإضافة صورتك: ارفع ملف اسمه photo.jpg وبدّل السطر اللي تحت بـ <div class="photo"><img src="photo.jpg" alt="أحمد عمران"></div> -->
+  <div class="photo" aria-hidden="true">أ ع</div>
+</section>
+<section id="about"><div class="course"><h2>أنا مين؟</h2>
+  <p>اسمي أحمد عمران، بدرس هندسة الكمبيوتر في جامعة مايو. صناعة المحتوى شغفي من البداية، وبدأت فيها لأني عايز يكون ليّا تأثير في المجتمع.</p></div></section>
+<section id="topics"><h2>بتكلم عن إيه؟</h2><div class="grid">
+  <div class="course"><h3>تطوير الذات</h3><p>أفكار وعادات تساعدك تتحسن خطوة بخطوة.</p></div>
+  <div class="course"><h3>التنمية البشرية</h3><p>محتوى عن الأهداف والثقة بالنفس وتنظيم الحياة.</p></div>
+  <div class="course"><h3>قراءة الكتب</h3><p>كتب بقراها وأهم اللي بطلع بيه منها.</p></div>
+</div></section>
+<section id="contact"><h2>تواصل معايا</h2>
+  <p>للشغل والتعاون، ابعتلي على أي حساب من دول:</p>
+  <!-- حط لينك كل حساب مكان علامة # -->
+  <div class="links"><a class="btn" href="#">يوتيوب</a><a class="btn" href="#">تيك توك</a><a class="btn" href="#">إنستجرام</a></div>
+</section>
+</main>
+<footer class="wrap"><p>جميع الحقوق محفوظة © أحمد عمران</p></footer>
+</div>
+</body>
+</html>
